@@ -118,10 +118,19 @@ Sem a parte de IoT, o modelo e o painel não teriam o que mostrar. O ESP32 e o b
 
 ## 3.4 Feedback dos avaliadores
 
-Os pontos abaixo vieram das devolutivas da Sprint 3. As respostas a eles estão nos commits de 06/09 a 24/10 do repositório FORZY-PRINCIPAL.
+Na devolutiva da Sprint 3, os avaliadores da Forzy disseram que:
 
-- **Positivos:** a integração com o hardware real (ESP32 + MPU6050), o uso das normas (ISO 10816 e ISA‑18.2) e o painel bem completo.
-- **A melhorar:** o alerta precisava aparecer de forma mais clara para o operador; as telas precisavam se conectar melhor (por exemplo, do 3D para o diagnóstico); o operador precisava de uma visão mais simples; e o ML precisava ser explicado e não podia ser só um z-score. Os quatro pontos foram tratados: alerta crítico em tela cheia, perfis Operador/Analista, link do 3D para o Diagnóstico e o autoencoder documentado.
+- **Ponto positivo:** o projeto ficou **muito bom** de forma geral.
+- **Ponto de melhoria:** devíamos **focar mais no modelo e nas funcionalidades dele**.
+
+**O que fizemos com esse feedback:** a maior parte da evolução depois da Sprint 3 foi no modelo e em como ele é usado:
+
+- trocamos o z-score por um **autoencoder** treinado nos dados reais da bancada;
+- documentamos a arquitetura, o treino e os limiares (README e `treinar_modelo.py`);
+- ligamos o índice de anomalia ao **alerta crítico**, ao **Diagnóstico** (causa raiz e projeção de falha) e à **Ordem de Serviço** automática;
+- colocamos as métricas do modelo na tela de Governança.
+
+Nesta sprint, o teste com anomalias injetadas (seção 3.2) também foi feito para responder a esse ponto, mostrando com números o que o modelo consegue detectar.
 
 \pagebreak
 

@@ -3,11 +3,11 @@
 As três matérias estão prontas em PDF (veja o `resumo.md` de cada pasta). Antes de entregar, confira estes pontos:
 
 ## Geral
-- O README do FORZY-PRINCIPAL lista mais dois integrantes: **Pietro Boroto Rodrigues (RM 562407)** e **Vitor Soares Gonçalves (RM 566181)**. Eu coloquei só vocês três, como você pediu. Se eles também forem do grupo nessas matérias, me avisa que eu adiciono.
+- Integrantes: confirmado, só vocês três.
 - Ainda não subi nada pro GitHub. Os commits estão só aqui, na branch `claude/bold-lamport-ej5e95`. Quando quiser, é só falar "pode subir" que eu crio/subo os 3 repositórios.
 
 ## IoT
-- **Feedback dos avaliadores (seção 3.4):** eu deduzi os pontos pelos commits ("itens 9/11 do feedback", "prioridade alta – alerta na cara"). **Confira e troque pelo feedback real** que vocês receberam.
+- Feedback dos avaliadores (seção 3.4): atualizado com o feedback real (projeto muito bom; focar mais no modelo e nas funcionalidades dele).
 - Deixei claro que a base da Sprint 3 (`dados_coleta_sprint.csv`) foi **gerada pelo modo mock** do `coletor.py`, porque o próprio README da Sprint 3 diz isso. O enunciado pede pra identificar se o dado é simulado.
 - O teste do autoencoder usa **anomalias injetadas** por nós, e isso também está escrito no documento.
 
