@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+qiskit
+qiskit-aer
+qiskit-algorithms
+qiskit-machine-learning
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+requests
+reportlab
+dill

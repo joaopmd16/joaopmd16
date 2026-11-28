@@ -1,0 +1,39 @@
+{
+  "alarmes_historico_p2": 8,
+  "alarmes_historico_p1": 2,
+  "n": 7183,
+  "tp": 583,
+  "tn": 599,
+  "fp": 1,
+  "fn": 17,
+  "acuracia": 0.985,
+  "precisao": 0.9982876712328768,
+  "recall": 0.9716666666666667,
+  "f1": 0.9847972972972974,
+  "deteccao_por_tipo": {
+    "eixo 1 vibrando / eixo 2 parado": 1.0,
+    "vibração sem aceleração (sensor)": 1.0,
+    "aquecimento só no eixo 1": 0.915
+  },
+  "cloud": {
+    "registros": 410,
+    "inicio": "2026-08-24 22:00:10-03:00",
+    "fim": "2026-09-06 20:47:49-03:00",
+    "erros": 0,
+    "vel_max": 0.06,
+    "temp_range": [
+      33.0,
+      34.0
+    ]
+  },
+  "forzy": {
+    "vel_max_m1": 7.46,
+    "vel_med_m1": 2.500199081163859,
+    "temp_range": [
+      27.0,
+      46.0
+    ],
+    "t0": "2026-05-19T11:46:10.921000",
+    "t_end": "2026-05-19T15:43:14.082000"
+  }
+}

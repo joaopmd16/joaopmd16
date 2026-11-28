@@ -1,0 +1,73 @@
+{
+  "anomalias": {
+    "classico_svm_rbf": {
+      "acuracia": 0.9461020211742059,
+      "precisao": 0.8551401869158879,
+      "recall": 0.8798076923076923,
+      "f1": 0.8672985781990521,
+      "tempo_treinamento_s": 1.841681976000018,
+      "latencia_inferencia_ms": 0.12991400000146314,
+      "n_features": 60
+    },
+    "quantico_qsvc": {
+      "acuracia": 0.77,
+      "precisao": 0.4,
+      "recall": 0.3,
+      "f1": 0.34285714285714286,
+      "tempo_treinamento_s": 62.73334533100001,
+      "latencia_inferencia_ms": 715.9545192999985,
+      "n_qubits": 4,
+      "n_amostras_treino": 150,
+      "n_amostras_teste": 100
+    }
+  },
+  "manutencao": {
+    "classico_random_forest": {
+      "acuracia": 0.9133782483156881,
+      "precisao": 0.8875737116023416,
+      "recall": 0.9149599721087496,
+      "f1": 0.9001789475127507,
+      "tempo_treinamento_s": 2.995561695000106,
+      "latencia_inferencia_ms": 0.47712785000157965,
+      "n_features": 60
+    },
+    "quantico_vqc": {
+      "acuracia": 0.22,
+      "precisao": 0.13669560424417804,
+      "recall": 0.375,
+      "f1": 0.1994392664999621,
+      "tempo_treinamento_s": 69.0691891030001,
+      "latencia_inferencia_ms": 3.7302876000012475,
+      "n_qubits": 4,
+      "n_amostras_treino": 150,
+      "n_amostras_teste": 100
+    }
+  },
+  "config": {
+    "n_qubits": 4,
+    "window": 6,
+    "n_features_classicas": 60,
+    "max_qml_train": 150,
+    "max_qml_test": 100,
+    "sensores": [
+      "tensao_v",
+      "corrente_a",
+      "temperatura_c",
+      "rotacao_rpm",
+      "vibracao_mm_s",
+      "pressao_bar",
+      "eficiencia_pct",
+      "thd_tensao_pct",
+      "thd_corrente_pct",
+      "corrente_partida_a"
+    ],
+    "classes_manutencao": [
+      "alerta",
+      "critico",
+      "normal"
+    ],
+    "random_state": 42,
+    "total_janelas_dataset": 5195,
+    "total_registros_brutos": 5200
+  }
+}

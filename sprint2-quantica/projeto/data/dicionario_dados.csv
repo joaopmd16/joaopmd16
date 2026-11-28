@@ -1,0 +1,9 @@
+variavel,unidade,descricao
+timestamp,data/hora,"Leitura temporal, 1 registro por minuto."
+tensao_v,V,"Tensão do motor, esperada próxima de 220 V."
+corrente_a,A,Corrente elétrica; elevações indicam carga/sobrecarga.
+temperatura_c,°C,Temperatura operacional; valores altos indicam risco térmico.
+rotacao_rpm,RPM,Rotação do eixo; quedas sugerem aumento de carga ou desgaste.
+vibracao_mm_s,mm/s,Vibração mecânica; crescimento gradual sugere degradação.
+anomalia,0/1,"Rótulo binário: 0 normal, 1 anomalia."
+urgencia_manutencao,classe,"normal, alerta ou critico."

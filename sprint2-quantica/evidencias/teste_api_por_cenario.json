@@ -1,0 +1,98 @@
+{
+ "normal": {
+  "real_anomalia": 0,
+  "real_urg": "normal",
+  "cl": [
+   "normal",
+   "normal",
+   0.0976,
+   21.1
+  ],
+  "q": [
+   "normal",
+   "critico",
+   0.836,
+   1838.6
+  ]
+ },
+ "anomalia_sobreaquecimento_sobrecarga": {
+  "real_anomalia": 1,
+  "real_urg": "critico",
+  "cl": [
+   "anomalia",
+   "critico",
+   0.95,
+   20.6
+  ],
+  "q": [
+   "normal",
+   "critico",
+   0.836,
+   1654.9
+  ]
+ },
+ "anomalia_distorcao_harmonica": {
+  "real_anomalia": 1,
+  "real_urg": "alerta",
+  "cl": [
+   "anomalia",
+   "alerta",
+   0.5478,
+   18.1
+  ],
+  "q": [
+   "anomalia",
+   "alerta",
+   0.484,
+   1644.9
+  ]
+ },
+ "anomalia_vibracao_queda_rotacao": {
+  "real_anomalia": 1,
+  "real_urg": "critico",
+  "cl": [
+   "anomalia",
+   "critico",
+   0.9424,
+   15.8
+  ],
+  "q": [
+   "normal",
+   "alerta",
+   0.484,
+   2031.3
+  ]
+ },
+ "degradacao_gradual": {
+  "real_anomalia": 0,
+  "real_urg": "alerta",
+  "cl": [
+   "normal",
+   "alerta",
+   0.5335,
+   17.2
+  ],
+  "q": [
+   "normal",
+   "alerta",
+   0.484,
+   1779.1
+  ]
+ },
+ "anomalia_mascarada": {
+  "real_anomalia": 1,
+  "real_urg": "alerta",
+  "cl": [
+   "normal",
+   "alerta",
+   0.5192,
+   17.5
+  ],
+  "q": [
+   "normal",
+   "alerta",
+   0.484,
+   1642.4
+  ]
+ }
+}
