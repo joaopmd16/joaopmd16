@@ -19,4 +19,4 @@ As três matérias estão prontas em PDF (veja o `resumo.md` de cada pasta). Ant
 ## RPA
 - O log da Forzy Cloud mostra execuções em 24/08, 27/08 (de hora em hora) e uma sessão de ~2 h em 06/09. **Não** rodou de hora em hora por duas semanas, e escrevi assim no documento.
 - O web scraping não rodou aqui (o ambiente não acessa a Wikipedia). Usei a execução salva da Sprint 3 como evidência e mostrei que o robô trata o erro sem travar.
-- Não consegui tirar prints novos do painel IMS Forzy (a automação do login foi bloqueada aqui). Se quiser, tire uns 2 ou 3 prints (Copiloto/OS, RPA, alerta crítico) e me manda que eu coloco no PDF.
+- Prints do painel: tirados da versão local (mesmo código do forzy.vercel.app, que este ambiente não acessa) com o login de demo e colocados nos PDFs de RPA e IoT.

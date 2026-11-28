@@ -33,8 +33,8 @@ Como o enunciado pede, deixamos claro de onde veio cada dado:
 |---|---|---|---|
 | **Coleta** | ESP32 + MPU6050 lendo X, Y, Z a 100 Hz e mandando pela serial. Base entregue era simulada. | Firmware novo calcula o **RMS de velocidade em janelas de 1 s a 200 Hz** no próprio ESP32 e manda JSON (`ax_rms`, `mag_rms`, `temp_c`, `freq_hz`). Somamos duas fontes reais da Forzy: o dataset da bancada e a Forzy Cloud (S1/S2). | `firmware/esp32_devkit_mpu6050_rms/`, `serial_bridge.py`, `daily_bridge.py` |
 | **Registro** | `coletor.py` salvava um CSV com timestamp e rótulo (normal/anômala). | Além do CSV, o `daily_bridge.py` foi feito para rodar **sozinho pelo Agendador de Tarefas do Windows** e grava a Forzy Cloud em `forzy_cloud_log.csv` (410 registros, 0 erros). Ele rodou uma vez em 24/08, de hora em hora em 27/08 e numa sessão contínua de cerca de 2 h em 06/09. O sistema também guarda leituras e eventos no navegador. | `dados/forzy_cloud_log.csv` (Fig. 3) |
-| **Visualização** | Gráfico estático em matplotlib (`comparacao_condicoes.png`) e um `dashboard.html` que só lia o CSV. | Painel web **ao vivo** (IMS Forzy): gauges, histórico, faixas da ISO 10816, alarmes ISA‑18.2, SCADA 2D/3D e tela "IoT ao Vivo" que lê o ESP32 por Web Serial ou pelo bridge Python. Dá pra escolher a fonte: Dataset Forzy, ESP32, Forzy Cloud ou simulado. | `vision.html`, `iot.js`, `forzy.js` (Fig. 3 e 4) |
-| **ML / DL** | **Não tinha.** A separação normal/anômala era só visual, pelo RMS. | **Autoencoder** (rede neural 6‑8‑2‑8‑6, NumPy puro) treinado nos dados reais da bancada, que gera um índice de anomalia. Roda direto no navegador. | `treinar_modelo.py`, `modelo.js`, `data/forzy-model.js` (Fig. 4 e 5) |
+| **Visualização** | Gráfico estático em matplotlib (`comparacao_condicoes.png`) e um `dashboard.html` que só lia o CSV. | Painel web **ao vivo** (IMS Forzy): gauges, histórico, faixas da ISO 10816, alarmes ISA‑18.2, SCADA 2D/3D e tela "IoT ao Vivo" que lê o ESP32 por Web Serial ou pelo bridge Python. Dá pra escolher a fonte: Dataset Forzy, ESP32, Forzy Cloud ou simulado. | `vision.html`, `iot.js`, `forzy.js` (Fig. 3, 4 e 6) |
+| **ML / DL** | **Não tinha.** A separação normal/anômala era só visual, pelo RMS. | **Autoencoder** (rede neural 6‑8‑2‑8‑6, NumPy puro) treinado nos dados reais da bancada, que gera um índice de anomalia. Roda direto no navegador. | `treinar_modelo.py`, `modelo.js`, `data/forzy-model.js` (Fig. 6 e 7) |
 | **Uso dos alertas** | Não tinha. | O índice de anomalia e os limites viram alerta crítico na tela, entram no Diagnóstico (causa raiz, projeção de falha) e geram Ordem de Serviço automática. | `alerta-critico.js`, `copiloto.js` |
 
 ## 2.2 Sprint 3 – o que tínhamos
@@ -58,6 +58,10 @@ Na Sprint 3 a base era simulada, mas já dava pra ver bem a diferença entre as 
 
 ![Forzy Cloud S1/S2 gravada pelo daily_bridge.py (motor parado em todo o período coletado)](evidencias/fig5_forzy_cloud.png)
 
+![Tela "IoT ao Vivo" do IMS Forzy: fontes Simulação, ESP32 Real (USB) e Forzy Cloud, com leituras em tempo real e status ISO](evidencias/tela_iot.png)
+
+![Tela Início: fábrica com 18 motores, status por setor e alertas automáticos à direita](evidencias/tela_inicio.png)
+
 **O que não avançou e por quê:**
 
 - **A base rotulada normal/anômala com motor real não foi refeita.** Para gerar uma anomalia de verdade a gente precisaria desbalancear ou danificar a bancada da Forzy, e isso não era permitido. Por isso usamos um modelo **não supervisionado** (autoencoder), que só precisa de dados normais.
@@ -69,7 +73,7 @@ Na Sprint 3 a base era simulada, mas já dava pra ver bem a diferença entre as 
 
 ## 3.1 O que as visualizações mostraram
 
-A Figura 4 junta as variáveis do motor real com o índice de anomalia. Dá pra ver:
+A Figura 6 junta as variáveis do motor real com o índice de anomalia. Dá pra ver:
 
 - **Quatro partidas do motor** (por volta de 3, 30, 87 e 118 min), com a vibração chegando a **7,46 mm/s**, acima do limite de alarme da ISO 10816 (4,5 mm/s). Em média, a velocidade do eixo 1 ficou em 2,5 mm/s.
 - **Os dois eixos sobem juntos.** A correlação entre eixo 1 e eixo 2 é praticamente 1, porque eles fazem parte do mesmo conjunto mecânico.

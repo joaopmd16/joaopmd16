@@ -121,6 +121,18 @@ Na execução da Sprint 3 (20/08), o robô extraiu **14 linhas** de comparação
 - **Pensado para o operador:** o perfil Operador vê só o que precisa (a OS), sem jargão técnico.
 - **Rastreável:** cada robô deixa log, e as ações importantes entram na auditoria.
 
+## 3.7 Telas do sistema final
+
+As capturas abaixo são da versão final do IMS Forzy (a mesma publicada em forzy.vercel.app), tiradas com o usuário de demonstração.
+
+![Copiloto de Manutenção: Ordem de Serviço gerada automaticamente (OS-2026-0001, prioridade P1)](evidencias/tela_os.png)
+
+![Tela RPA: robô de coleta executado em 8 ativos (20 processados, 0 erros)](evidencias/tela_rpa_coleta.png)
+
+![Log de execuções dos robôs (coleta, carga da fábrica e do dataset)](evidencias/tela_rpa_log.png)
+
+![Tela Pipeline: execução completa, mapeamento de ativos e OCR com IA](evidencias/tela_pipeline.png)
+
 \pagebreak
 
 # 4. Pendências e melhorias futuras
