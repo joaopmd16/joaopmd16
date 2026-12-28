@@ -1,6 +1,6 @@
 <div align="center">
 
-# João Pedro
+# joao
 
 ### `Estudante de IA @ FIAP | Machine Learning • NLP • IoT • Computer Vision`
 
