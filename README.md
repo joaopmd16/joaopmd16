@@ -1,14 +1,16 @@
 # joao
 
-artificial intelligence graduate — fiap
+artificial intelligence graduate — fiap sp Brazil.
 
-python / r / javascript / c++ / css\
-tensorflow / scikit-learn / streamlit / aws / arduino
+python / r / javascript / c++ / sql / css
+pandas / scikit-learn / tensorflow / pytorch / opencv
+langchain / chromadb / fastapi / streamlit / docker / aws
+esp32 / arduino / qiskit
 
 ## projects
 
-- [stemfy](https://github.com/joaopmd16/STEMFY) — spotify mod for iphone that splits vocals, drums, bass and melody. in progress
-- [forzy](https://github.com/joaopmd16/FORZY-PRINCIPAL) — industrial pump monitoring with esp32 and ml. team project
-- [spacerag](https://github.com/joaopmd16/GS-1SEM-SpaceRAG) — chat that answers questions from documents about space and climate
-- [plate ocr](https://github.com/joaopmd16/SPRINT4-VISAO) — reads electric motor nameplates. team project
-- [sound classifier](https://github.com/joaopmd16/esp32-classificador-sons) — recognizes claps, whistles and knocks right on the esp32
+- stemfy — spotify mod for iphone that splits vocals, drums, bass and melody. in progress
+- forzy — industrial pump monitoring with esp32 and ml. team project
+- spacerag — chat that answers questions from documents about space and climate
+- plate ocr — reads electric motor nameplates. team project
+- sound classifier — recognizes claps, whistles and knocks right on the esp32
